@@ -2,7 +2,6 @@ name: 🔧 설정·의존성
 description: 프로젝트 설정, 라이브러리 추가·버전 변경, 린터·포매터 설정에 사용합니다.
 title: "[설정] "
 labels: ["chore"]
-projects: ["won-life-planning/3"]
 body:
   - type: dropdown
     id: wbs
