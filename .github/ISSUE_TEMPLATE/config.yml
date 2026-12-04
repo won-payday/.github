@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 팀 컨벤션 (노션)
-    url: https://app.notion.com/p/42123614f2b88017bbafe6d74320bac2
-    about: 이슈를 만들기 전에 브랜치·커밋·라벨 규칙을 확인하세요.
+  - name: 팀 개발·협업 컨벤션 (GitHub)
+    url: https://github.com/won-payday/.github/blob/main/CONTRIBUTING.md
+    about: 이슈를 만들기 전에 브랜치·커밋·라벨 및 최신 개발 기준을 확인하세요.
