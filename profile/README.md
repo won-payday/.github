@@ -2,6 +2,8 @@
 
 # 우리WON 페이데이 · PAYDAY
 
+<img src="assets/payday-hero.svg" alt="월급날, 세 친구와 함께 — PAYDAY 서비스와 푸딩, 위비, 두지" width="100%" />
+
 **월급날, 세 친구와 함께.**
 
 이번 월급에서 얼마를 남기고, 얼마를 어디로 옮길까?

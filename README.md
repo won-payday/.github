@@ -2,6 +2,8 @@
 
 # PAYDAY · Team WLP
 
+<img src="profile/assets/payday-hero.svg" alt="우리WON 페이데이 소개 배너" width="100%" />
+
 **월급날, 세 친구와 함께.**
 
 우리WON 청년 IT 아카데미 · B반 2팀 · 2026 최종 프로젝트
