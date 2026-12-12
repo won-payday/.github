@@ -31,6 +31,12 @@
 | [infra](https://github.com/won-payday/infra) | 개발·운영 환경, 배포, 모니터링 및 복구 설계 | AWS · Docker · Jenkins · Nginx |
 | **.github** | 조직 프로필, 공통 개발 규칙 및 협업 템플릿 | Markdown · GitHub |
 
+## Final project & portfolio
+
+[최종 산출물 및 체험 안내](docs/DELIVERABLES.md) · [팀원별 기여와 대표 PR](docs/CONTRIBUTIONS.md) · [기술 설계 및 문제 해결 20개 사례](docs/ENGINEERING.md)
+
+최종 발표 PDF와 서비스 소개 영상은 공개용 검토·게시 후 산출물 안내에 연결합니다. 시연 당시 자료와 현재 개발·운영 상태, 후속 개발 이력을 구분합니다.
+
 ## Collaboration
 
 팀 공통 규칙의 원문과 작업별 양식을 한곳에서 확인할 수 있습니다.
