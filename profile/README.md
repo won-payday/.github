@@ -85,6 +85,8 @@ flowchart TD
 
 ## 05. 저장소 및 기술 문서
 
+**[기술 설계와 트러블슈팅 20개 사례](../docs/ENGINEERING.md)** — 실제 코드·PR·검증 기록을 연결한 기술 문서 인덱스
+
 | Repository | 주요 내용 |
 | --- | --- |
 | [backend](https://github.com/won-payday/backend) | REST API, 금융 계산, AI 분석, DB 및 거래 실행 |
