@@ -64,6 +64,8 @@ flowchart LR
 
 ## Technical documentation
 
+**[PAYDAY 기술 문서 및 문제 해결 사례 통합 인덱스](docs/ENGINEERING.md)** — 백엔드·프론트엔드·인프라 기술 설계와 20개 사례
+
 | 문서 | 확인할 내용 |
 | :--- | :--- |
 | [백엔드 개발 기준](https://github.com/won-payday/backend/blob/develop/docs/README.md) | 최신 확정 정책, 기능 구현 및 검증 근거 |
