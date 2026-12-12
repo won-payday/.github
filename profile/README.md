@@ -56,6 +56,14 @@ flowchart LR
 | 안전한 모의 실행 | 승인 버전, 소유권, 실행 요청의 멱등성 및 거래 원장 관리를 통해 중복 실행과 데이터 불일치를 방지하는 구조입니다. |
 | 운영 및 협업 | GitHub Actions, 코드 리뷰, Jenkins 기반 배포 설계 및 AWS 이중화·장애 복구 구성을 활용했습니다. |
 
+### 최종 발표에서 소개한 기술 성과
+
+| **1,790개** | **99.68%** | **18/18건** | **2개 AZ** |
+| :---: | :---: | :---: | :---: |
+| 합성 데이터 정적 검증 시나리오 | 공통 분석 출력 토큰 감소 | 초기 DB 부정 삽입 거절 | AWS 운영 설계 |
+
+고객 유형 5종 × 358일의 정적 검증 범위, 개별 공통 분석 호출(15,518 → 49 출력 토큰), 12/02 초기 ERD v2.1 부정 데이터 검증, 비용을 고려한 AWS Multi-AZ 설계입니다. 실모델 전체 분석·운영 성능·실제 배포 가용성을 보장하는 수치가 아닙니다. [백엔드 기술 사례](https://github.com/won-payday/backend/blob/develop/docs/engineering/CASE_STUDIES.md) · [인프라 검증 범위](https://github.com/won-payday/infra#05-validation--evidence)
+
 ## 04. 시스템 구성
 
 ```mermaid
@@ -85,6 +93,8 @@ flowchart TD
 
 ## 05. 저장소 및 기술 문서
 
+**[최종 산출물 및 서비스 체험](../docs/DELIVERABLES.md) · [팀원별 기여와 대표 PR](../docs/CONTRIBUTIONS.md)**
+
 **[기술 설계와 트러블슈팅 20개 사례](../docs/ENGINEERING.md)** — 실제 코드·PR·검증 기록을 연결한 기술 문서 인덱스
 
 | Repository | 주요 내용 |
@@ -111,4 +121,4 @@ flowchart TD
 | [박은비](https://github.com/eunbii0) | UI/UX Design · Frontend | UI/UX 및 프로토타입, 금융기관 연결·자산 조회·최초 설정·대시보드·캘린더·회원가입 화면, 초기 DB 모델링·AI 기술 조사 |
 | [박신영](https://github.com/psy0314) | Frontend | 마이데이터·금융 API 조사, 로그인·홈·메뉴·금융정보 동의 초기 화면, 금액 입력 및 화면 사용성 개선 |
 
-기획 변경과 개발 상황에 따라 담당 범위를 조정하며 코드 리뷰, 기능 연동 및 테스트를 통해 협업했습니다.
+기획 변경과 개발 상황에 따라 담당 범위를 조정하며 코드 리뷰, 기능 연동 및 테스트를 통해 협업했습니다. [기능 영역별 협업 및 팀원별 대표 PR](../docs/CONTRIBUTIONS.md)에서 근거를 확인할 수 있습니다. PR 수를 기여도 순위로 해석하지 않습니다.
